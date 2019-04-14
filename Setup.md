@@ -41,6 +41,22 @@ node -v
 This uses the `.nvmrc` file in the project directory to specify the node version, so every developer uses the same version. 
 
 You should run `nvm use` each time you open a new terminal session. 
+
+If there is no `.nvmrc` file in the project directory you can use `nvm` with a specific version:
+
+```
+nvm install 10.15.3
+nvm use 10.15.3
+node -v
+```
+
+Or you can simply create the `.nvmrc` file containing:
+
+```
+10.15.3
+```
+
+We use 10.15.3 as it is the latest LTS (long term support) Version at the time of writing. 
  
 ### Windows
 
